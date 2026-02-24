@@ -1,0 +1,18 @@
+{
+  "agent_name": "Greeting Agent",
+  "agent_id": "699d8bd8e92f677846f32097",
+  "description": "Generates a warm, creative, personalized greeting based on the user's name and optional mood/context. Varies tone and style to keep greetings fresh and delightful.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "greeting": "string",
+    "name": "string",
+    "mood": "string"
+  },
+  "example_response": {
+    "greeting": "The personalized greeting message",
+    "name": "The user's name",
+    "mood": "The mood used for the greeting"
+  }
+}

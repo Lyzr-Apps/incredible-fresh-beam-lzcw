@@ -1,0 +1,12 @@
+{
+  "agent_name": "Greeting Agent",
+  "agent_id": "699d8bd8e92f677846f32097",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "greeting": "string",
+    "name": "string",
+    "mood": "string"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "agents": {
+    "greeting_agent": {
+      "agent_id": "699d8bd8e92f677846f32097",
+      "name": "Greeting Agent",
+      "type": "single",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.8,
+      "top_p": 0.95
+    }
+  }
+}
